@@ -1,10 +1,10 @@
 class ExampleHostApplication < Formula
   desc "Example host application executable for the https://github.com/flowscripter/dynamic-plugin-framework"
   homepage "https://github.com/flowscripter/example-host-application"
-  url "https://github.com/flowscripter/example-host-application/releases/download/v1.2.55/example-host-application_MacOS_aarch64.zip"
-  sha256 "90d656e39732f4fa37248c4e8e14fc7024f84b9e35c4c862fbf680c85bfc61fc"
+  url "https://github.com/flowscripter/example-host-application/releases/download/v1.2.56/example-host-application_MacOS_aarch64.zip"
+  sha256 "fd7e09ee0649ac7a2f0c5db57bf3c360382f88966de0acdf883ff1421cb83017"
   license "MIT"
-  version "v1.2.55"
+  version "v1.2.56"
 
   def install
     bin.install "example-host-application"
