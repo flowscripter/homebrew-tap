@@ -9,4 +9,9 @@ class ExampleHostApplication < Formula
   def install
     bin.install "example-host-application"
   end
+
+  test do
+    assert_match "Registering extensions for foo extension point",
+                 shell_output("#{bin}/example-host-application 2>&1")
+  end
 end

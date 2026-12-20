@@ -9,4 +9,8 @@ class ExampleCli < Formula
   def install
     bin.install "example-cli"
   end
+
+  test do
+    assert_match version.to_s.delete_prefix("v"), shell_output("#{bin}/example-cli --version")
+  end
 end
