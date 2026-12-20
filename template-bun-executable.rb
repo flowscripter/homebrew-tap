@@ -9,4 +9,8 @@ class TemplateBunExecutable < Formula
   def install
     bin.install "template-bun-executable"
   end
+
+  test do
+    assert_match "World 4", shell_output("#{bin}/template-bun-executable")
+  end
 end

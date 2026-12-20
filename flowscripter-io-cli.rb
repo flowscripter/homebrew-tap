@@ -9,4 +9,8 @@ class FlowscripterIoCli < Formula
   def install
     bin.install "flowscripter-io-cli"
   end
+
+  test do
+    assert_match version.to_s.delete_prefix("v"), shell_output("#{bin}/flowscripter-io-cli --version")
+  end
 end
