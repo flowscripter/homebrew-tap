@@ -1,10 +1,10 @@
 class ExampleCli < Formula
   desc "Simple example CLI using https://github.com/flowscripter/dynamic-cli-framework"
   homepage "https://github.com/flowscripter/example-cli"
-  url "https://github.com/flowscripter/example-cli/releases/download/v3.4.5/example-cli_MacOS_aarch64.zip"
-  sha256 "ced68f079fc61fc458e1f0ea5b0671c907e22284e1f99206f94af1118638b32f"
+  url "https://github.com/flowscripter/example-cli/releases/download/v3.4.6/example-cli_MacOS_aarch64.zip"
+  sha256 "4da01faf810a64cea88af0a28f372de9ca3f8abd30569b09a10bd2c19e4bc8df"
   license "MIT"
-  version "v3.4.5"
+  version "v3.4.6"
 
   def install
     bin.install "example-cli"
