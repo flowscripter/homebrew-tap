@@ -10,8 +10,9 @@ This is a Homebrew tap for Flowscripter binaries. It contains Ruby formula files
 
 Each `.rb` file follows the same minimal pattern:
 - Downloads a macOS aarch64 zip from a GitHub release
-- Installs a single binary with the same name as the formula class (snake-cased)
-- URL format: `https://github.com/flowscripter/<repo>/releases/download/<tag>/<repo>_MacOS_aarch64.zip`
+- Installs a single binary named after the formula file (the class is its CamelCase form, e.g. `fs-cli.rb` -> `FsCli`)
+- URL format: `https://github.com/flowscripter/<repo>/releases/download/<tag>/<executable>_MacOS_aarch64.zip`. The executable usually matches the repo name; `fs-cli.rb` installs `fs-cli` from `flowscripter/cli`.
+- A source repo's release job (`release-bun-executable` in flowscripter/.github) only rewrites `url`, `sha256` and `version` in an existing `<executable-name>.rb`, so a new formula is added by hand first. `fs-cli.rb` was added with placeholder values before the first `fs-cli` macOS release.
 - Has a `test do` block that runs the installed binary and checks its output (`brew test <formula>`)
 
 When updating a formula, the fields to change are: `url` (with the new version tag), `sha256`, and `version`.
