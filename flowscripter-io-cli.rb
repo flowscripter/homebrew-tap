@@ -1,10 +1,10 @@
 class FlowscripterIoCli < Formula
   desc "Example CLI using https://github.com/flowscripter/pluggable-io-framework"
   homepage "https://github.com/flowscripter/flowscripter-io-cli"
-  url "https://github.com/flowscripter/flowscripter-io-cli/releases/download/v3.4.4/flowscripter-io-cli_MacOS_aarch64.zip"
-  sha256 "bdea129d1d4d959f753bbd3fe273ab29ea9cda4d8c1535a5abbdfcd0e22fb0d5"
+  url "https://github.com/flowscripter/flowscripter-io-cli/releases/download/v3.4.5/flowscripter-io-cli_MacOS_aarch64.zip"
+  sha256 "492374cbae5a33646584264e6bc3de5cc6536c3dfd35ec4f417c46b862d40f27"
   license "MIT"
-  version "v3.4.4"
+  version "v3.4.5"
 
   def install
     bin.install "flowscripter-io-cli"
